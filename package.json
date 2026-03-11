@@ -1,0 +1,20 @@
+{
+  "name": "gtd-coach",
+  "version": "2.0.0",
+  "description": "Personal GTD coach for Claude Code with Things integration",
+  "keywords": [
+    "gtd",
+    "productivity",
+    "claude",
+    "things",
+    "task-management",
+    "claude-code",
+    "mcp"
+  ],
+  "author": "dkJespRa",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "file://~/Projects/gtd-coach"
+  }
+}

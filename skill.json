@@ -1,0 +1,35 @@
+{
+  "name": "gtd-coach",
+  "version": "1.0.0",
+  "description": "Personal GTD coach that helps clarify thoughts and structure actions in Things",
+  "author": "dkJespRa",
+  "commands": [
+    {
+      "name": "gtd-capture",
+      "description": "Capture and process thoughts into actionable items",
+      "aliases": ["capture", "inbox"]
+    },
+    {
+      "name": "gtd-review",
+      "description": "Guided weekly review of projects and tasks",
+      "aliases": ["review", "weekly"]
+    },
+    {
+      "name": "gtd-plan",
+      "description": "Break down a project into actionable next steps",
+      "aliases": ["plan", "project"]
+    },
+    {
+      "name": "gtd-clarify",
+      "description": "Take vague tasks and make them specific and actionable",
+      "aliases": ["clarify"]
+    }
+  ],
+  "mcp_servers": {
+    "things": {
+      "required": true,
+      "description": "Things MCP server for task management",
+      "setup_url": "https://github.com/hald/things-mcp"
+    }
+  }
+}
