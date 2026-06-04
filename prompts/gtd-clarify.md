@@ -48,8 +48,24 @@ Use the Things MCP to:
 - Update the task title
 - Add notes with context
 - Create tasks for all steps clarified
-- Tag appropriately
+- **Add context tags** (Computer, Hjemme, Ærinder, Arbejde, Telefon) based on WHERE/HOW it's done
 - Move to correct area/project
+
+## Context Tag Rules
+
+ALWAYS add appropriate context tags based on WHERE and HOW the task will be done:
+
+- `Computer` - Digital work (research, writing, email, posting online, browsing)
+- `Hjemme` - Physical tasks at home (cleaning, organizing, repairs, meeting people at home)
+- `Ærinder` - Errands outside home (shopping, store visits, pickups)
+- `Arbejde` - Work-specific tasks (usually combined with Computer)
+- `Telefon` - Phone calls or mobile-only tasks
+
+**Examples:**
+- "Review Q1 marketing channel performance data" → `Computer`, `Arbejde`
+- "Clean garage" → `Hjemme`
+- "Pick up prescription" → `Ærinder`
+- "Call Sarah about proposal" → `Telefon`, `Arbejde`
 
 ## Common Patterns
 

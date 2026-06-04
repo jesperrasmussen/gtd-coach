@@ -5,9 +5,11 @@ A personal GTD (Getting Things Done) coach that helps you clarify thoughts and s
 ## Features
 
 - **💭 Capture & Process** (`/gtd-capture`): Brain-dump thoughts and have Claude help you process them into actionable items
+- **🎯 Focus** (`/gtd-focus`): Get one task to work on based on your current context (computer, home, work, etc.)
 - **🔍 Weekly Review** (`/gtd-review`): Guided weekly review of your projects and tasks
 - **📋 Project Planning** (`/gtd-plan`): Break down projects into concrete next actions
 - **✨ Clarify Tasks** (`/gtd-clarify`): Transform vague tasks into specific, actionable items
+- **🤖 Auto-Clarify** (`/gtd-auto-clarify`): Automatically scan and refine unclear tasks with minimal interaction
 
 ## Prerequisites
 
@@ -45,9 +47,11 @@ When you first use a GTD skill, Claude Code will prompt you to approve the Thing
 The skills are located in `~/.claude/skills/` as individual commands:
 
 - `/gtd-capture` - `~/.claude/skills/gtd-capture/`
+- `/gtd-focus` - `~/.claude/skills/gtd-focus/`
 - `/gtd-review` - `~/.claude/skills/gtd-review/`
 - `/gtd-plan` - `~/.claude/skills/gtd-plan/`
 - `/gtd-clarify` - `~/.claude/skills/gtd-clarify/`
+- `/gtd-auto-clarify` - `~/.claude/skills/gtd-auto-clarify/`
 
 ### 4. Restart Claude Code
 
@@ -68,6 +72,21 @@ Claude will guide you through:
 2. Clarifying what each item means
 3. Determining if it's actionable
 4. Creating structured tasks/projects in Things
+
+### Focus on One Task
+
+When you're ready to work and want to know what to do next:
+
+```
+/gtd-focus
+```
+
+Tell Claude your context (computer, home, errands, work, phone) and get:
+1. ONE prioritized task matching your context
+2. Explanation of why this task was selected
+3. Option to work on it with Claude's help or independently
+4. Automatic task completion tracking
+5. Quick transition to the next task when ready
 
 ### Weekly Review
 
@@ -111,6 +130,25 @@ Claude will:
 2. Identify vague or unclear items
 3. Help you rewrite them to be specific and actionable
 4. Update them in Things
+
+### Auto-Clarify (Fast Mode)
+
+For quick bulk refinement with minimal interaction:
+
+```
+/gtd-auto-clarify
+```
+
+Claude will:
+1. Scan all your tasks and score them for clarity
+2. Identify unclear tasks (score < 6/10)
+3. Auto-generate refined versions using AI inference
+4. Present batch suggestions for one-click approval
+5. Update multiple tasks at once
+
+**When to use:**
+- `/gtd-clarify` - Interactive, thorough, best for a few tasks
+- `/gtd-auto-clarify` - Fast, autonomous, best for bulk cleanup
 
 ## GTD Principles
 
